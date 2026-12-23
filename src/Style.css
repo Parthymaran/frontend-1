@@ -1,0 +1,20 @@
+.parent{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    height:700px;
+    width:400px;
+    background-color: rgb(181, 186, 182);
+    box-shadow: 0 10px 30px rgba(195, 114, 114, 0.6);
+}
+.img{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 350px;
+    height: 250px;
+    width: 250px;
+    background-color: rgb(88, 222, 10);
+    box-shadow: 0 10px 30px rgba(87, 237, 6, 0.6);
+}
